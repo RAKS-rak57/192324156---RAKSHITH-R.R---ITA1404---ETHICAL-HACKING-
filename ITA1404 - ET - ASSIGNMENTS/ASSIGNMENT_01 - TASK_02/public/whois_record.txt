@@ -1,0 +1,3 @@
+SIMULATED registry record (planted for the lab)
+Domain: sentrycare.lab        Org: SentryCare Multi-Specialty Hospital
+NetRange: 192.168.56.0/24     Tech contact: it.admin@sentrycare.lab

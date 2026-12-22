@@ -1,0 +1,3 @@
+SIMULATED search-engine results (planted for the lab)
+portal.sentrycare.lab - Patient Portal login
+www.sentrycare.lab - Dr. Demo Kumar (dr.kumar@sentrycare.lab)

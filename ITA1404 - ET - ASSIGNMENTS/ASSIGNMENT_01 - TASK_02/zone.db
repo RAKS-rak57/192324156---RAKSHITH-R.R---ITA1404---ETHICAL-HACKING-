@@ -1,0 +1,8 @@
+$TTL 300
+@ IN SOA ns1.sentrycare.lab. hostmaster.sentrycare.lab. (1 3600 600 86400 300)
+@ IN NS ns1
+ns1 IN A 127.0.0.1
+www IN A 127.0.0.1
+portal IN A 127.0.0.1
+files IN A 192.168.56.40
+db IN A 192.168.56.50
