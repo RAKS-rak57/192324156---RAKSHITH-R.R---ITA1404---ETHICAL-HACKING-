@@ -1,0 +1,19 @@
+# Nmap 7.94SVN scan initiated Thu Dec 24 03:24:07 2026 as: nmap -n -sS -p 21,22,23,25,53,80,139,443,445,3389,8080 --reason -oN ../outputs/B_syn.txt 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.0000090s latency).
+
+PORT     STATE    SERVICE       REASON
+21/tcp   open     ftp           syn-ack ttl 64
+22/tcp   closed   ssh           reset ttl 64
+23/tcp   closed   telnet        reset ttl 64
+25/tcp   closed   smtp          reset ttl 64
+53/tcp   open     domain        syn-ack ttl 64
+80/tcp   open     http          syn-ack ttl 64
+139/tcp  closed   netbios-ssn   reset ttl 64
+443/tcp  closed   https         reset ttl 64
+445/tcp  filtered microsoft-ds  no-response
+3389/tcp filtered ms-wbt-server no-response
+8080/tcp open     http-proxy    syn-ack ttl 64
+MAC Address: 52:27:7A:B7:59:B8 (Unknown)
+
+# Nmap done at Thu Dec 24 03:24:09 2026 -- 1 IP address (1 host up) scanned in 1.29 seconds

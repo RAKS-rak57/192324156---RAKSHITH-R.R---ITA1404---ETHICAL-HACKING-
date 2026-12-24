@@ -1,0 +1,16 @@
+# Nmap 7.94SVN scan initiated Thu Dec 24 03:24:09 2026 as: nmap -n -sU -p 53,67,69,123,137,161,500,1900 --reason -oN ../outputs/C_udp.txt 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up, received arp-response (0.000088s latency).
+
+PORT     STATE  SERVICE    REASON
+53/udp   open   domain     udp-response ttl 64
+67/udp   closed dhcps      port-unreach ttl 64
+69/udp   closed tftp       port-unreach ttl 64
+123/udp  open   ntp        udp-response ttl 64
+137/udp  closed netbios-ns port-unreach ttl 64
+161/udp  open   snmp       udp-response ttl 64
+500/udp  closed isakmp     port-unreach ttl 64
+1900/udp closed upnp       port-unreach ttl 64
+MAC Address: 52:27:7A:B7:59:B8 (Unknown)
+
+# Nmap done at Thu Dec 24 03:24:11 2026 -- 1 IP address (1 host up) scanned in 2.47 seconds

@@ -1,0 +1,10 @@
+www
+portal
+mail
+dev
+vpn
+ftp
+test
+admin
+ns1
+intranet

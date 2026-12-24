@@ -1,0 +1,3 @@
+$ nmap -sS (as unprivileged user)
+You requested a scan type which requires root privileges.
+QUITTING!

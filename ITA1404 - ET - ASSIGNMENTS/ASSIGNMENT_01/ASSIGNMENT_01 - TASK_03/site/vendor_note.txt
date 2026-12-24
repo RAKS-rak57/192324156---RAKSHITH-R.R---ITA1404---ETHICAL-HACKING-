@@ -1,0 +1,1 @@
+SIMULATED vendor note - portal runs PHP 7.4 ; support window Sunday 02:00

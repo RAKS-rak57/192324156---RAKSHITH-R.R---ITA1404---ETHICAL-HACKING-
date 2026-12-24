@@ -1,0 +1,5 @@
+max_retries trials open_found expected avg_seconds
+0 10 28 30 .2146
+1 10 30 30 .2932
+3 10 30 30 .1761
+6 10 30 30 .1978

@@ -1,0 +1,15 @@
+marketplace install recon/domains-hosts/brute_hosts
+marketplace install reporting/html
+workspaces create sentrycare
+options set NAMESERVER 192.168.56.10
+db insert domains sentrycare.lab~persona
+modules load recon/domains-hosts/brute_hosts
+options set WORDLIST /tmp/words.txt
+run
+show hosts
+modules load reporting/html
+options set CREATOR Rakshith
+options set CUSTOMER SentryCare-lab
+options set FILENAME /tmp/recon_report.html
+run
+exit

@@ -1,0 +1,10 @@
+DORK> site:sentrycare.lab
+    admin.html | Admin Login  files.sentrycare.lab
+    index.html | SentryCare Patient Portal  portal.sentrycare.lab
+    staff_directory.txt | SIMULATED staff list - Dr. Demo Kumar dr.kumar@sentrycare.lab ; IT Adm
+    vendor_note.txt | SIMULATED vendor note - portal runs PHP 7.4 ; support window Sunday 02
+DORK> site:sentrycare.lab filetype:txt
+    staff_directory.txt | SIMULATED staff list - Dr. Demo Kumar dr.kumar@sentrycare.lab ; IT Adm
+    vendor_note.txt | SIMULATED vendor note - portal runs PHP 7.4 ; support window Sunday 02
+DORK> site:sentrycare.lab intitle:"admin"
+    admin.html | Admin Login  files.sentrycare.lab

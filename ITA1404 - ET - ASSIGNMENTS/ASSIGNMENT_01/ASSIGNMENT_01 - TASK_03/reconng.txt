@@ -1,0 +1,133 @@
+[*] Version check disabled.
+
+    _/_/_/    _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/
+   _/    _/  _/        _/        _/      _/  _/_/    _/            _/_/    _/  _/       
+  _/_/_/    _/_/_/    _/        _/      _/  _/  _/  _/  _/_/_/_/  _/  _/  _/  _/  _/_/_/
+ _/    _/  _/        _/        _/      _/  _/    _/_/            _/    _/_/  _/      _/ 
+_/    _/  _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/    
+
+
+                                          /\
+                                         / \\ /\
+    Sponsored by...               /\  /\/  \\V  \/\
+                                 / \\/ // \\\\\ \\ \/\
+                                // // BLACK HILLS \/ \\
+                               www.blackhillsinfosec.com
+
+                  ____   ____   ____   ____ _____ _  ____   ____  ____
+                 |____] | ___/ |____| |       |   | |____  |____ |
+                 |      |   \_ |    | |____   |   |  ____| |____ |____
+                                   www.practisec.com
+
+                      [recon-ng v5.1.2, Tim Tomes (@lanmaster53)]                       
+
+[*] No modules enabled/installed.
+
+[recon-ng][default] > marketplace install recon/domains-hosts/brute_hosts
+[*] Module installed: recon/domains-hosts/brute_hosts
+[*] Reloading modules...
+[recon-ng][default] > marketplace install reporting/html
+[*] Module installed: reporting/html
+[*] Reloading modules...
+[recon-ng][default] > workspaces create sentrycare
+[recon-ng][sentrycare] > options set NAMESERVER 192.168.56.10
+NAMESERVER => 192.168.56.10
+[recon-ng][sentrycare] > db insert domains sentrycare.lab~persona
+[*] 1 rows affected.
+[recon-ng][sentrycare] > modules load recon/domains-hosts/brute_hosts
+[recon-ng][sentrycare][brute_hosts] > options set WORDLIST /tmp/words.txt
+WORDLIST => /tmp/words.txt
+[recon-ng][sentrycare][brute_hosts] > run
+
+--------------
+SENTRYCARE.LAB
+--------------
+[*] No Wildcard DNS entry found.
+[*] www.sentrycare.lab => (A) 192.168.56.10
+[*] vpn.sentrycare.lab => (A) 192.168.56.40
+[*] portal.sentrycare.lab => (A) 192.168.56.10
+[*] mail.sentrycare.lab => (A) 192.168.56.20
+[*] dev.sentrycare.lab => (A) 192.168.56.30
+[*] ftp.sentrycare.lab => No record found.
+[*] admin.sentrycare.lab => No record found.
+[*] test.sentrycare.lab => No record found.
+[*] intranet.sentrycare.lab => No record found.
+[*] Country: None
+[*] Host: www.sentrycare.lab
+[*] Ip_Address: 192.168.56.10
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+[*] ns1.sentrycare.lab => (A) 192.168.56.10
+[*] Country: None
+[*] Host: portal.sentrycare.lab
+[*] Ip_Address: 192.168.56.10
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+[*] Country: None
+[*] Host: mail.sentrycare.lab
+[*] Ip_Address: 192.168.56.20
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+[*] Country: None
+[*] Host: vpn.sentrycare.lab
+[*] Ip_Address: 192.168.56.40
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+[*] Country: None
+[*] Host: ns1.sentrycare.lab
+[*] Ip_Address: 192.168.56.10
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+[*] Country: None
+[*] Host: dev.sentrycare.lab
+[*] Ip_Address: 192.168.56.30
+[*] Latitude: None
+[*] Longitude: None
+[*] Notes: None
+[*] Region: None
+[*] --------------------------------------------------
+
+-------
+SUMMARY
+-------
+[*] 6 total (6 new) hosts found.
+[recon-ng][sentrycare][brute_hosts] > show hosts
+
+  +---------------------------------------------------------------------------------------------------------------+
+  | rowid |          host         |   ip_address  | region | country | latitude | longitude | notes |    module   |
+  +---------------------------------------------------------------------------------------------------------------+
+  | 1     | www.sentrycare.lab    | 192.168.56.10 |        |         |          |           |       | brute_hosts |
+  | 2     | portal.sentrycare.lab | 192.168.56.10 |        |         |          |           |       | brute_hosts |
+  | 3     | mail.sentrycare.lab   | 192.168.56.20 |        |         |          |           |       | brute_hosts |
+  | 4     | vpn.sentrycare.lab    | 192.168.56.40 |        |         |          |           |       | brute_hosts |
+  | 5     | ns1.sentrycare.lab    | 192.168.56.10 |        |         |          |           |       | brute_hosts |
+  | 6     | dev.sentrycare.lab    | 192.168.56.30 |        |         |          |           |       | brute_hosts |
+  +---------------------------------------------------------------------------------------------------------------+
+
+[*] 6 rows returned
+[recon-ng][sentrycare][brute_hosts] > modules load reporting/html
+[recon-ng][sentrycare] > modules load reporting/html
+[recon-ng][sentrycare][html] > options set CREATOR Rakshith
+CREATOR => Rakshith
+[recon-ng][sentrycare][html] > options set CUSTOMER SentryCare-lab
+CUSTOMER => SentryCare-lab
+[recon-ng][sentrycare][html] > options set FILENAME /tmp/recon_report.html
+FILENAME => /tmp/recon_report.html
+[recon-ng][sentrycare][html] > run
+[*] Report generated at '/tmp/recon_report.html'.
+[recon-ng][sentrycare][html] > exit
