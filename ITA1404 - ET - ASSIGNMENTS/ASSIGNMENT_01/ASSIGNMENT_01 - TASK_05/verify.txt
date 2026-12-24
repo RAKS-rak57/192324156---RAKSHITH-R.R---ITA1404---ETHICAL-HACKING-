@@ -1,0 +1,37 @@
+$ SYST/FEAT/HELP to port 21
+220 pyftpdlib 2.2.0 ready.
+215 UNIX Type: L8
+211-Features supported:
+ EPRT
+ EPSV
+ MDTM
+ MFMT
+ MLST type*;perm*;size*;modify*;unique*;unix.mode;unix.uid;unix.gid;
+ REST STREAM
+ SIZE
+ TVFS
+ UTF8
+211 End FEAT.
+214-The following commands are recognized:
+$ SYST/FEAT/HELP to port 2121
+220 (vsFTPd 2.3.4)
+530 Please login with USER and PASS.
+530 Please login with USER and PASS.
+530 Please login with USER and PASS.
+
+$ ss -ltnp (on the target)
+192.168.56.10:53 users:(("named",pid=5153,fd=20))
+127.0.0.1:953 users:(("named",pid=5153,fd=22))
+0.0.0.0:21 users:(("python3",pid=5151,fd=4))
+0.0.0.0:80 users:(("python3",pid=5149,fd=3))
+0.0.0.0:2121 users:(("python3",pid=5169,fd=3))
+0.0.0.0:8080 users:(("python3",pid=5150,fd=3))
+192.168.56.10:8081 users:(("php",pid=5168,fd=4))
+$ ps (process behind 2121)
+5129 /bin/bash --norc -O expand_aliases -c trap : KILL; cd /home/claude/t67; export T=192.168.56.10 cat > up.sh <<'E' ip netns list | grep -q '^target' && { ip netns pids target | xargs -r kill -9; ip netns del target; } ip link del veth-a 2>/dev/null cd /home/claude/t67/task5/code; ./setup_lab.sh >/dev/null 2>&1 </dev/null; ./setup_extra.sh </dev/null >/dev/null 2>&1; cd /home/claude/t67 E . ./up.sh cd task5/code { for p in 21 2121; do echo "\$ SYST/FEAT/HELP to port $p"; (sleep 1; for c in SYST FEAT HELP QUIT; do printf "$c\r\n"; sleep 0.4; done) | timeout 8 nc $T $p | head -14; done; echo; echo '$ ss -ltnp (on the target)'; ip netns exec target ss -ltnp | awk 'NR>1{print $4, $6}'; echo '$ ps (process behind 2121)'; pgrep -af fake_ftp; echo '$ package versions'; dpkg-query -W bind9 python3; pip show pyftpdlib 2>/dev/null | head -2; } > ../outputs/verify.txt; cat ../outputs/verify.txt cd ../../task6/code; N=/home/claude/t67/nuclei $N -t sentry-records-idor.yaml -u http://$T:8081 -duc -ni -nc > ../outputs/custom.txt 2>&1; cat ../outputs/custom.txt timeout 230 python3 meter.py ../outputs/nuclei_time.txt $N -t /home/claude/t67/tpl -l targets.txt -duc -ni -nc -rl 1000 -c 50 -o ../outputs/nuclei.txt -je ../outputs/nuclei.json; cat ../outputs/nuclei_time.txt ../outputs/nuclei.txt
+5169 python3 fake_ftp.py
+$ package versions
+bind9	1:9.18.39-0ubuntu0.24.04.9
+python3	3.12.3-0ubuntu2.1
+Name: pyftpdlib
+Version: 2.2.0

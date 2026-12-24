@@ -1,0 +1,19 @@
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.4.10
+
+		projectdiscovery.io
+
+[WRN] Found 1 templates with runtime error (use -validate flag for further examination)
+[INF] Current nuclei version: v3.4.10 (unknown) - remove '-duc' flag to enable update checks
+[INF] Current nuclei-templates version: v10.5.4 (unknown) - remove '-duc' flag to enable update checks
+[INF] New templates added in latest release: 149
+[INF] Templates loaded for current scan: 709
+[INF] Executing 709 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 1
+[INF] Templates clustered: 237 (Reduced 232 Requests)
+[codeigniter-env] [http] [high] http://192.168.56.10:8081/.env [paths="/.env"]
+[INF] Scan completed in 16.452478709s. 1 matches found.

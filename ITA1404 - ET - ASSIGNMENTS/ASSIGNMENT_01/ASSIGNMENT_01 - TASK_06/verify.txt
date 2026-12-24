@@ -1,0 +1,13 @@
+$ curl /.env
+DB_PASSWORD=dummy-lab-value
+
+$ anonymous FTP listing on 21
+226 listing ok, exit 0
+$ curl -I X-Frame-Options on 8081
+0
+$ two Nikto XSS/report paths vs the home page
+/ -> <title>SentryCare Records</title>
+/phpimageview.php?pic=javascript:alert(1) -> <!doctype html><html><head><title>404 Not Found</title><style>body { background-color: #fcfcfc; color: #333333; margin: 0; padding:0; }h1 { font-size: 1.5em; font-weight: normal; background-color: #9999cc; min-height:2em; line-height:2em; border-bottom: 1px inset black; margin: 0; }h1, p { padding-left: 10px; }code.url { background-color: #eeeeee; font-family:monospace; padding:0 2px;}</style></head><body><h1>Not Found</h1><p>The requested resource <code class="url">/phpimageview.php?pic=javascript:alert(1)</code> was not found on this server.</p></body></html>
+/reports/rwservlet?server=repserv -> <title>SentryCare Records</title>
+$ records IDOR
+Dummy Patient B

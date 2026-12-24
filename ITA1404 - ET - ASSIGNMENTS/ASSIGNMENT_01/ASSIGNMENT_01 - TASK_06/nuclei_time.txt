@@ -1,0 +1,1 @@
+seconds=37.2 cpu_seconds=5.9 peak_ram_mb=787 exit=0

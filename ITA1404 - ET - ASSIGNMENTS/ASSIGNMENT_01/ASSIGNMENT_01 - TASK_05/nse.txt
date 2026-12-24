@@ -1,0 +1,34 @@
+# Nmap 7.94SVN scan initiated Thu Dec 24 04:27:58 2026 as: nmap -n -sV --script ftp-anon,ftp-syst,http-title,http-server-header,http-enum,dns-nsid,banner -p 21,53,80,2121,8080,8081 -oN ../outputs/nse.txt 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000014s latency).
+
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     pyftpdlib 2.2.0
+|_banner: 220 pyftpdlib 2.2.0 ready.
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|  Connected to: 192.168.56.10:21
+|  Waiting for username.
+|  TYPE: ASCII; STRUcture: File; MODE: Stream
+|  Data connection closed.
+|_End of status.
+53/tcp   open  domain  ISC BIND 9.18.39-0ubuntu0.24.04.9 (Ubuntu Linux)
+| dns-nsid: 
+|_  bind.version: 9.18.39-0ubuntu0.24.04.9-Ubuntu
+80/tcp   open  http    SimpleHTTPServer 0.6 (Python 3.12.3)
+|_http-server-header: SimpleHTTP/0.6 Python/3.12.3
+|_http-title: Site doesn't have a title (text/html).
+2121/tcp open  ftp     vsftpd 2.3.4
+|_banner: 220 (vsFTPd 2.3.4)
+8080/tcp open  http    SimpleHTTPServer 0.6 (Python 3.12.3)
+|_http-server-header: SimpleHTTP/0.6 Python/3.12.3
+|_http-title: Site doesn't have a title (text/html).
+8081/tcp open  http    PHP cli server 5.5 or later
+|_http-title: SentryCare Records
+MAC Address: 9E:C0:53:CC:89:E1 (Unknown)
+Service Info: OSs: Linux, Unix; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 04:28:26 2026 -- 1 IP address (1 host up) scanned in 27.90 seconds

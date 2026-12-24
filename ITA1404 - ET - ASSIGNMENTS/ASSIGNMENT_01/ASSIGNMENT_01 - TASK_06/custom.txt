@@ -1,0 +1,28 @@
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.4.10
+
+		projectdiscovery.io
+
+[ERR] Could not read nuclei-ignore file: open /root/.config/nuclei/.nuclei-ignore: no such file or directory
+goroutine 1 [running]:
+runtime/debug.Stack()
+	runtime/debug/stack.go:26 +0x5e
+github.com/projectdiscovery/nuclei/v3/pkg/catalog/config.ReadIgnoreFile()
+	github.com/projectdiscovery/nuclei/v3/pkg/catalog/config/ignorefile.go:21 +0xd3
+github.com/projectdiscovery/nuclei/v3/internal/runner.(*Runner).RunEnumeration(0xc000f7fd40)
+	github.com/projectdiscovery/nuclei/v3/internal/runner/runner.go:541 +0x2cd
+main.main()
+	./main.go:223 +0xc12
+
+[INF] Current nuclei version: v3.4.10 (unknown) - remove '-duc' flag to enable update checks
+[INF] Current nuclei-templates version:  (unknown) - remove '-duc' flag to enable update checks
+[INF] New templates added in latest release: 0
+[INF] Templates loaded for current scan: 1
+[WRN] Loading 1 unsigned templates for scan. Use with caution.
+[INF] Targets loaded for current scan: 1
+[sentry-records-idor] [http] [high] http://192.168.56.10:8081/records.php?id=102
+[INF] Scan completed in 4.402728ms. 1 matches found.

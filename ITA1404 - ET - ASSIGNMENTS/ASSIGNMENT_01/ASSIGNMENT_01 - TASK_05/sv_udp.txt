@@ -1,0 +1,37 @@
+# Nmap 7.94SVN scan initiated Thu Dec 24 04:26:15 2026 as: nmap -n -sU -sV -p 53,123,161 -oN ../outputs/sv_udp.txt 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000036s latency).
+
+PORT    STATE SERVICE VERSION
+53/udp  open  domain  ISC BIND 9.18.39-0ubuntu0.24.04.9 (Ubuntu Linux)
+123/udp open  ntp?
+161/udp open  snmp?
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port123-UDP:V=7.94SVN%I=7%D=12/24%Time=6B2C9EEC%P=x86_64-pc-linux-gnu%r
+SF:(NTPRequest,D,"lab-udp-reply")%r(NTP_REQ,D,"lab-udp-reply")%r(RPCCheck,
+SF:D,"lab-udp-reply")%r(DNSVersionBindReq,D,"lab-udp-reply")%r(DNSStatusRe
+SF:quest,D,"lab-udp-reply")%r(NBTStat,D,"lab-udp-reply")%r(Help,D,"lab-udp
+SF:-reply")%r(SIPOptions,D,"lab-udp-reply")%r(Sqlping,D,"lab-udp-reply")%r
+SF:(SNMPv1public,D,"lab-udp-reply")%r(SNMPv3GetRequest,D,"lab-udp-reply")%
+SF:r(xdmcp,D,"lab-udp-reply")%r(AFSVersionRequest,D,"lab-udp-reply")%r(DNS
+SF:-SD,D,"lab-udp-reply")%r(Citrix,D,"lab-udp-reply")%r(Kerberos,D,"lab-ud
+SF:p-reply")%r(sybaseanywhere,D,"lab-udp-reply")%r(NetMotionMobility,D,"la
+SF:b-udp-reply")%r(DTLSSessionReq,D,"lab-udp-reply")%r(QUIC,D,"lab-udp-rep
+SF:ly");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port161-UDP:V=7.94SVN%I=7%D=12/24%Time=6B2C9EEC%P=x86_64-pc-linux-gnu%r
+SF:(SNMPv1public,D,"lab-udp-reply")%r(SNMPv3GetRequest,D,"lab-udp-reply")%
+SF:r(RPCCheck,D,"lab-udp-reply")%r(DNSVersionBindReq,D,"lab-udp-reply")%r(
+SF:DNSStatusRequest,D,"lab-udp-reply")%r(NBTStat,D,"lab-udp-reply")%r(Help
+SF:,D,"lab-udp-reply")%r(SIPOptions,D,"lab-udp-reply")%r(Sqlping,D,"lab-ud
+SF:p-reply")%r(NTPRequest,D,"lab-udp-reply")%r(xdmcp,D,"lab-udp-reply")%r(
+SF:AFSVersionRequest,D,"lab-udp-reply")%r(DNS-SD,D,"lab-udp-reply")%r(Citr
+SF:ix,D,"lab-udp-reply")%r(Kerberos,D,"lab-udp-reply")%r(sybaseanywhere,D,
+SF:"lab-udp-reply")%r(NetMotionMobility,D,"lab-udp-reply")%r(DTLSSessionRe
+SF:q,D,"lab-udp-reply")%r(QUIC,D,"lab-udp-reply");
+MAC Address: 9E:C0:53:CC:89:E1 (Unknown)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 04:27:58 2026 -- 1 IP address (1 host up) scanned in 102.84 seconds

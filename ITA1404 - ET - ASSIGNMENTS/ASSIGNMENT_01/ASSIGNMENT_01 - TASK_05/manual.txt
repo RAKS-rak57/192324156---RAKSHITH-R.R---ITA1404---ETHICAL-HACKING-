@@ -1,0 +1,18 @@
+$ nc 192.168.56.10 21
+220 pyftpdlib 2.2.0 ready.
+$ nc 192.168.56.10 2121
+220 (vsFTPd 2.3.4)
+$ HEAD / on 80
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.3
+$ HEAD / on 8080
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.3
+$ HEAD / on 8081
+HTTP/1.0 200 OK
+$ dig version.bind CH TXT
+"9.18.39-0ubuntu0.24.04.9-Ubuntu"
+$ nc -u 192.168.56.10 123
+lab-udp-reply
+$ nc -u 192.168.56.10 161
+lab-udp-reply

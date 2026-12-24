@@ -1,0 +1,14 @@
+id: sentry-records-idor
+info:
+  name: Unauthenticated patient record access
+  author: rakshith
+  severity: high
+http:
+  - method: GET
+    path: ["{{BaseURL}}/records.php?id=102"]
+    matchers-condition: and
+    matchers:
+      - type: status
+        status: [200]
+      - type: word
+        words: ["Dummy Patient B"]

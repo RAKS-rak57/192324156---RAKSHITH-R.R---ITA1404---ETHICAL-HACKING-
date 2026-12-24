@@ -1,0 +1,1 @@
+[codeigniter-env] [http] [high] http://192.168.56.10:8081/.env [paths="/.env"]

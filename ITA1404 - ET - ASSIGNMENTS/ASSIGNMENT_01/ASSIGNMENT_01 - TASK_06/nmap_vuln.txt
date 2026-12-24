@@ -1,0 +1,28 @@
+# Nmap 7.94SVN scan initiated Thu Dec 24 04:47:28 2026 as: nmap -n -sV --script vuln --script-timeout 45 -p 21,53,80,2121,8080,8081 -oN ../outputs/nmap_vuln.txt 192.168.56.10
+Nmap scan report for 192.168.56.10
+Host is up (0.000013s latency).
+
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     pyftpdlib 2.2.0
+53/tcp   open  domain  ISC BIND 9.18.39-0ubuntu0.24.04.9 (Ubuntu Linux)
+80/tcp   open  http    SimpleHTTPServer 0.6 (Python 3.12.3)
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-server-header: SimpleHTTP/0.6 Python/3.12.3
+2121/tcp open  ftp     vsftpd 2.3.4
+8080/tcp open  http    SimpleHTTPServer 0.6 (Python 3.12.3)
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-server-header: SimpleHTTP/0.6 Python/3.12.3
+8081/tcp open  http    PHP cli server 5.5 or later
+|_http-majordomo2-dir-traversal: ERROR: Script execution failed (use -d to debug)
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+MAC Address: CE:BE:B2:3C:C0:51 (Unknown)
+Service Info: OSs: Linux, Unix; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 04:48:38 2026 -- 1 IP address (1 host up) scanned in 69.36 seconds
