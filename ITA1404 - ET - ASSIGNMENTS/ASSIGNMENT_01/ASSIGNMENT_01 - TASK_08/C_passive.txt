@@ -1,0 +1,12 @@
+$ passive broadcast asset announcements received (3s window)
+
+
+$ ARP entries learned without any active probing
+10.0.1.2 dev v-sea lladdr ae:15:70:15:09:9a REACHABLE 
+192.0.2.1 dev eth0 lladdr 02:fc:00:00:00:05 STALE 
+
+$ tcpdump summary of captured frames
+19:45:39.468024 ARP, Request who-has 10.0.1.2 tell 10.0.1.1, length 44
+19:45:39.468045 ARP, Reply 10.0.1.2 is-at ae:15:70:15:09:9a, length 28
+19:45:40.469221 ARP, Request who-has 10.0.1.2 tell 10.0.1.1, length 44
+19:45:40.469243 ARP, Reply 10.0.1.2 is-at ae:15:70:15:09:9a, length 28

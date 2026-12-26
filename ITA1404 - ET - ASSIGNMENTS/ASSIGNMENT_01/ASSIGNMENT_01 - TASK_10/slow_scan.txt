@@ -1,0 +1,63 @@
+# Nmap 7.94SVN scan initiated Fri Dec 25 19:58:33 2026 as: nmap -n -Pn -T1 --max-retries 0 --scan-delay 600ms -p 15001-15010 -sV -oN ../outputs/slow_scan.txt 127.0.0.1
+Nmap scan report for 127.0.0.1
+Host is up (0.000042s latency).
+
+PORT      STATE SERVICE   VERSION
+15001/tcp open  unknown
+15002/tcp open  onep-tls?
+15003/tcp open  unknown
+15004/tcp open  unknown
+15005/tcp open  unknown
+15006/tcp open  unknown
+15007/tcp open  unknown
+15008/tcp open  unknown
+15009/tcp open  unknown
+15010/tcp open  unknown
+9 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15001-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF0%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(JavaRMI,12,"PumpOS/1\.0\x20ready\r\n")%r(GetRequest,E,"
+SF:ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15002-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF1%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15003-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF2%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15004-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF3%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15005-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF4%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15006-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF5%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15007-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF6%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15008-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF7%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port15009-TCP:V=7.94SVN%I=7%D=12/25%Time=6B2ECAF8%P=x86_64-pc-linux-gnu
+SF:%r(NULL,12,"PumpOS/1\.0\x20ready\r\n")%r(GenericLines,12,"PumpOS/1\.0\x
+SF:20ready\r\n")%r(GetRequest,12,"PumpOS/1\.0\x20ready\r\n")%r(HTTPOptions
+SF:,E,"ERR\x20overload\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 25 19:58:49 2026 -- 1 IP address (1 host up) scanned in 16.25 seconds

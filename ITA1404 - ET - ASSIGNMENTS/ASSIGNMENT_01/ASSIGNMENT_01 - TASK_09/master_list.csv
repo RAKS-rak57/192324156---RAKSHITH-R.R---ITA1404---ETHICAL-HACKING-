@@ -1,0 +1,18 @@
+ID,Finding,Source task,CVSS,CVSS severity,Likelihood(1-5),Impact(1-5),EPSS,Business context
+F1,SQL injection in patient record lookup,Task7,9.8,Critical,4,5,NA(app-specific),Direct access to patient records
+F2,IDOR - view any patient's appointment via uid parameter,Task7,7.5,High,4,5,NA(app-specific),Patient privacy breach (business logic)
+F3,Exposed backup.sql with patient data,Task6/7,7.5,High,3,5,NA(app-specific),Direct data exposure
+F4,Exposed .env file (Nuclei),Task6,7.5,High,3,4,NA(app-specific),Credential/config exposure
+F5,Reflected XSS in search,Task7,6.1,Medium,3,3,NA(app-specific),Session/account compromise
+F6,Double-booking - no business rule check,Task7,5.0,Medium(assessor),2,3,NA(app-specific),Scheduling integrity only
+F7,Anonymous FTP login,Task6,5.3,Medium,3,2,0.15(illustrative),Limited file exposure
+F8,PHP version with known vulnerabilities,Task7,7.5,High,3,3,0.08(illustrative),Depends on which sub-CVE applies
+F9,Missing CSP header,Task7,4.3,Medium(assessor),2,2,NA,Defense-in-depth gap
+F10,Missing anti-clickjacking header,Task6/7,4.3,Medium(assessor),2,2,NA,Defense-in-depth gap
+F11,Cookie without HttpOnly/SameSite,Task6/7,3.1,Low(assessor),2,2,NA,Session theft harder, not direct
+F12,X-Powered-By / server version disclosure,Task6/7,2.0,Low(assessor),2,1,NA,Reconnaissance aid only
+F13,BIND 9.18.39 cache-poisoning (CVE-2025-40778),Task5,8.6,High,1,4,0.0001,Patched by Ubuntu already; low real likelihood
+F14,Python tarfile ReDoS (CVE-2024-6232),Task5,7.5,High,2,3,0.012,Needs attacker-supplied archive processed by app
+F15,Fake/outdated FTP banner (CVE-2011-2523) - verified FALSE POSITIVE,Task5,9.8,Critical(as reported)/0(actual),1,1,0.94(if real),Excluded from final ranking - confirmed false
+F16,Exposed staff emails and vendor note via OSINT,Task2/3,NA,Low(assessor),3,2,NA,Phishing/social-engineering enabler
+F17,Public DNS zone transfer,Task2,5.3,Medium,2,2,NA,Internal naming exposed

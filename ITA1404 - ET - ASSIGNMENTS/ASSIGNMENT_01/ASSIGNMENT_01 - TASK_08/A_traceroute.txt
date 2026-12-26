@@ -1,0 +1,22 @@
+$ traceroute -n 10.0.3.2
+traceroute to 10.0.3.2 (10.0.3.2), 30 hops max, 60 byte packets
+ 1  10.0.1.2  0.066 ms
+ 2  10.0.2.2  0.018 ms
+ 3  10.0.3.2  0.017 ms
+
+$ traceroute -n -I (ICMP) 10.0.3.2
+traceroute to 10.0.3.2 (10.0.3.2), 30 hops max, 60 byte packets
+ 1  10.0.1.2  0.020 ms
+ 2  10.0.2.2  0.009 ms
+ 3  10.0.3.2  0.007 ms
+
+$ mtr -n -r -c 3 10.0.3.2
+Start: 2026-12-25T19:45:18+0000
+HOST: vm                          Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.1.2                   0.0%     3    0.1   0.1   0.1   0.1   0.0
+  2.|-- 10.0.2.2                   0.0%     3    0.1   0.1   0.1   0.1   0.0
+  3.|-- 10.0.3.2                   0.0%     3    0.1   0.1   0.1   0.1   0.0
+
+$ traceroute -n to the web and ftp hosts (same route)
+traceroute to 10.0.1.2 (10.0.1.2), 30 hops max, 60 byte packets
+ 1  10.0.1.2  0.075 ms

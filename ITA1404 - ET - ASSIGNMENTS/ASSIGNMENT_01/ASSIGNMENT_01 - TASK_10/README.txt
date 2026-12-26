@@ -1,0 +1,1 @@
+cloud_stand_in.py and pump.py/supervisor.sh are sandbox stand-ins for the new cloud portal and infusion-pump assets. Results in outputs/ are from a single-host sandbox demo, not a real cloud account or medical device: pumps are deliberately fragile single-threaded services built to model disruption risk safely.

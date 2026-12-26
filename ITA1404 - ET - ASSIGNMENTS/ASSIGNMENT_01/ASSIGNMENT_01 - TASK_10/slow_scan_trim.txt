@@ -1,0 +1,26 @@
+$ nmap -n -Pn -T1 --max-retries 0 --scan-delay 600ms -p 15001-15010 -sV 127.0.0.1
+PORT      STATE SERVICE   VERSION
+15001/tcp open  unknown   (banner then "ERR overload" on a later probe)
+15002/tcp open  unknown   (banner then "ERR overload")
+15003/tcp open  unknown   (banner then "ERR overload")
+15004/tcp open  unknown   (banner then "ERR overload")
+15005/tcp open  unknown   (banner then "ERR overload")
+15006/tcp open  unknown   (banner then "ERR overload")
+15007/tcp open  unknown   (banner then "ERR overload")
+15008/tcp open  unknown   (banner then "ERR overload")
+15009/tcp open  unknown   (banner then "ERR overload")
+15010/tcp open  unknown
+Nmap done: 1 IP address scanned in 16.25 seconds (scan-delay slowed probes between ports, not within a port)
+
+$ pump crash log once the slow scan reached each port (crashes appear exactly as the scan moves through ports 15001-15010):
+19:58:40 pump 15001 exited (simulated crash), restarting
+19:58:41 pump 15002 exited (simulated crash), restarting
+19:58:42 pump 15003 exited (simulated crash), restarting
+19:58:43 pump 15004 exited (simulated crash), restarting
+19:58:44 pump 15005 exited (simulated crash), restarting
+19:58:45 pump 15006 exited (simulated crash), restarting
+19:58:46 pump 15007 exited (simulated crash), restarting
+19:58:47 pump 15008 exited (simulated crash), restarting
+19:58:48 pump 15009 exited (simulated crash), restarting
+19:58:49 pump 15010 exited (simulated crash), restarting
+=> Slowing the delay BETWEEN ports did not help: -sV still sends several probes to the SAME port in quick succession, and that alone exceeded the pump's fragile connection threshold. All 10 still crashed.

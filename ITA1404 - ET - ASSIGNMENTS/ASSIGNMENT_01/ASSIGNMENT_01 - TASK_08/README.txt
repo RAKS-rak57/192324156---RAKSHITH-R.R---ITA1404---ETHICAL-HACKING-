@@ -1,0 +1,1 @@
+Run as root in your own isolated environment: sudo ./setup_net.sh then sudo ./discover.sh. Builds a 3-hop namespace lab and runs traceroute/mtr, Nmap topology mapping, a passive-capture test, and an ICMP-blocked re-test. Results in outputs/ are from a sandbox demo run.

@@ -1,0 +1,26 @@
+$ nmap -n -Pn -T4 --max-retries 1 -p 15001-15010 -sV 127.0.0.1
+PORT      STATE SERVICE   VERSION
+15001/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15002/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15003/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15004/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15005/tcp open  unknown   (banner: "PumpOS/1.0 ready", then "ERR overload")
+15006/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15007/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15008/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15009/tcp open  unknown   (banner: "PumpOS/1.0 ready")
+15010/tcp open  unknown
+Nmap done: 1 IP address scanned in 1.34 seconds
+
+$ pump crash log immediately after this scan (10 pump stand-ins, all restarted by their supervisor):
+19:58:30 pump 15005 exited (simulated crash), restarting
+19:58:30 pump 15007 exited (simulated crash), restarting
+19:58:30 pump 15009 exited (simulated crash), restarting
+19:58:30 pump 15008 exited (simulated crash), restarting
+19:58:30 pump 15006 exited (simulated crash), restarting
+19:58:30 pump 15001 exited (simulated crash), restarting
+19:58:30 pump 15010 exited (simulated crash), restarting
+19:58:30 pump 15004 exited (simulated crash), restarting
+19:58:30 pump 15003 exited (simulated crash), restarting
+19:58:30 pump 15002 exited (simulated crash), restarting
+=> All 10 pump stand-ins crashed (and were auto-restarted) within 1 second of the aggressive scan starting.

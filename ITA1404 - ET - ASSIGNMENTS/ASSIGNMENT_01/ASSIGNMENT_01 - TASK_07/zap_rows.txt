@@ -1,0 +1,8 @@
+High|PHP Version with Known Vulnerabilities|1
+Medium|Content Security Policy (CSP) Header Not Set|5
+Medium|Missing Anti-clickjacking Header|3
+Low|Cookie No HttpOnly Flag|2
+Low|Cookie without SameSite Attribute|2
+Low|Server Leaks Information via &quot;X-Powered-By&quot; HTTP Response Header Field(s)|5
+Low|X-Content-Type-Options Header Missing|3
+Informational|Session Management Response Identified|2

@@ -1,0 +1,42 @@
+$ With ICMP blocked at the target firewall:
+
+$ traceroute -n 10.0.3.2
+traceroute to 10.0.3.2 (10.0.3.2), 30 hops max, 60 byte packets
+ 1  10.0.1.2  0.038 ms
+ 2  10.0.2.2  0.010 ms
+ 3  10.0.3.2  0.012 ms
+
+$ traceroute -n -T -p 80 (TCP SYN mode) 10.0.3.2
+traceroute to 10.0.3.2 (10.0.3.2), 30 hops max, 60 byte packets
+ 1  10.0.1.2  0.020 ms
+ 2  10.0.2.2  0.008 ms
+ 3  10.0.3.2  0.019 ms
+
+$ mtr -n -r -c 3 10.0.3.2
+Start: 2026-12-25T19:45:42+0000
+HOST: vm                          Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.1.2                   0.0%     3    0.1   0.1   0.1   0.1   0.0
+  2.|-- 10.0.2.2                   0.0%     3    0.1   0.1   0.1   0.1   0.0
+  3.|-- ???                       100.0     3    0.0   0.0   0.0   0.0   0.0
+
+$ nmap -sn (ICMP-based host discovery) 10.0.3.2
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-25 19:45 UTC
+Nmap scan report for 10.0.3.2
+Host is up (0.000037s latency).
+Nmap done: 1 IP address (1 host up) scanned in 0.02 seconds
+
+$ nmap -Pn -O -p21,80 (fallback: skip ping, probe known port) 10.0.3.2
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-25 19:45 UTC
+Nmap scan report for 10.0.3.2
+Host is up (0.000091s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+80/tcp open  http
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Linux 3.1 (92%), Linux 3.2 (92%), AXIS 210A or 211 Network Camera (Linux 2.6.17) (92%), Linux 2.6.32 (92%), Linux 3.2 - 4.9 (92%), Linux 4.15 - 5.8 (91%), Linux 5.4 (91%), Linux 2.6.32 - 3.10 (91%), Linux 3.16 (91%), Linux 5.3 - 5.4 (91%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 3 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 3.54 seconds

@@ -1,0 +1,1 @@
+app.php is the small lab web app used as a DVWA/Juice Shop stand-in. Scans were run against it with Nikto and ZAP 2.17.1 (zap.sh -cmd -quickurl ... -quickout ...). Results are from a sandbox demo run, not a real hospital system.

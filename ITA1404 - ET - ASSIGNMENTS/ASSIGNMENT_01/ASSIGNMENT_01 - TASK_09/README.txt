@@ -1,0 +1,1 @@
+master_list.csv is the combined Tasks 2-8 finding list. rankA/B/C.txt are the three generated rankings. CVSS and EPSS values for real CVEs are from public sources (NVD/ISC/Red Hat and EPSS); app-specific findings use an illustrative weight, noted in the report.

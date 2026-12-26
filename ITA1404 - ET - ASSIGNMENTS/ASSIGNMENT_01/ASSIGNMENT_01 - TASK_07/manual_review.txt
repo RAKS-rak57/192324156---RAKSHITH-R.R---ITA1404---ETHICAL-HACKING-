@@ -1,0 +1,28 @@
+=== Manual review notes ===
+$ curl -i sql injection test
+<pre>Dummy Patient A
+Dummy Patient B
+Dummy Patient C
+</pre>
+$ curl -i reflected XSS test
+<h2>Results for: <script>alert(document.cookie)</script></h2>
+$ curl -i cookie and security headers
+HTTP/1.1 200 OK
+Host: 127.0.0.1:8090
+Date: Fri, 25 Dec 2026 19:52:26 GMT
+Connection: close
+X-Powered-By: PHP/8.3.6
+Set-Cookie: PHPSESSID=5p0larkqvgiepv3ji4ldpuaccs; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Content-type: text/html; charset=UTF-8
+
+
+$ IDOR / business-logic: view another patient appointment without auth check
+<h2>Appointments for patient 103</h2><p>Dummy Patient C - Dr. Demo, 10:00 AM</p><p>Book another: <a href="/book.php?doctor=1&slot=2026-12-30T10:00">10:00</a> <a href="/book.php?doctor=1&slot=2026-12-30T10:00">(same slot, different patient allowed - logic flaw)</a></p>
+$ Business logic: double-book the same slot with a different patient
+Booked slot 2026-12-30T10:00 with doctor 1 (no double-booking check - business logic flaw)
+$ Exposed backup file
+-- dummy backup
+INSERT INTO patients VALUES(1,'Dummy Patient A');
