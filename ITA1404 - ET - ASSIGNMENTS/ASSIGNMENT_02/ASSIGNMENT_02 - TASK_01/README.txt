@@ -1,0 +1,1 @@
+Task 1 is a planning/comparison task (no lab commands run). The three phase-mapped plan summaries here point to the full text in the report; the report itself holds the complete phase-mapping tables, comparison, and justification.
